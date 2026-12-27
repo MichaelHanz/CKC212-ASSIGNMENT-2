@@ -1,11 +1,6 @@
-/**
- * Represents a node in a binary expression tree.
- * Each node is one of three types: a numeric leaf, a variable leaf,
- * or a binary operator internal node (+, -, *, /).
- */
 public class Node {
 
-    /**
+    /*
      * Initializing the type of inputs in the node class
      */
     public enum NodeType {
